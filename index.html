@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artisan Jewelry | Handcrafted Unique Pieces</title>
+    <meta name="description" content="Discover our collection of handmade jewelry crafted with love and attention to detail">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#8B5A2B",
+                        secondary: "#D4AF37",
+                        accent: "#C0C0C0"
+                    },
+                    fontFamily: {
+                        sans: ['"Playfair Display"', 'serif'],
+                        body: ['"Open Sans"', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body class="font-body bg-gray-50">
+    <!-- Header with Navigation -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center">
+                    <img src="https://th.bing.com/th/id/OIP.wCUyyaLMaEwEo1aZwYqrHgHaHa?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Artisan Jewelry Logo" class="h-12 w-auto">
+                    <span class="ml-3 text-2xl font-sans font-bold text-primary">Artisan Jewelry</span>
+                </div>
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#" class="text-primary hover:text-secondary font-medium">Home</a>
+                    <a href="#products" class="text-primary hover:text-secondary font-medium">Shop</a>
+                    <a href="#about" class="text-primary hover:text-secondary font-medium">About</a>
+                    <a href="#contact" class="text-primary hover:text-secondary font-medium">Contact</a>
+                </nav>
+                <div class="flex items-center space-x-4">
+                    <a href="#cart" class="text-primary hover:text-secondary">
+                        <i class="fas fa-shopping-cart text-xl"></i>
+                        <span class="ml-1">(0)</span>
+                    </a>
+                    <button class="md:hidden text-primary">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-r from-primary to-secondary text-white py-20">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-5xl font-sans font-bold mb-6">Handcrafted Jewelry</h1>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">Unique pieces made with passion and attention to detail</p>
+            <a href="#products" class="bg-white text-primary px-8 py-3 rounded-full font-medium hover:bg-gray-100 transition duration-300">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <ssection id="products" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-sans font-bold text-center text-primary mb-12">Our Collection</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Product 1 -->
+                <div class="bg-gray-50 rounded-lg overflow-hidden shadow-md hover:shadow-lg transition duration-300">
+                    <img src="https://turquoisetradersdirect.com/cdn/shop/files/3A8C9B06-E80E-4486-AE8A-F4383D84A9DF.jpg?v=1753313662&width=550" alt="Silver Pendant Necklace" class="w-full h-64 object-cover" loading="lazy">
+                    <div class="p-6">
+                        <h3 class="text-xl font-sans font-bold text-primary mb-2">Silver Pendant Necklace</h3>
+                        <p class="text-gray-600 mb-4">Handcrafted sterling silver pendant with intricate details</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-secondary font-bold text-lg">$89.99</span>
+                            <button class="bg-primary text-white px-4 py-2 rounded hover:bg-secondary transition duration-300">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="bg-gray-50 rounded-lg overflow-hidden shadow-md hover:shadow-lg transition duration-300">
+                    <img src="https://turquoisetradersdirect.com/cdn/shop/files/98E14DA2-7DA4-4A76-A9AB-8BB5745D0AB2.jpg?v=1759771661&width=550" alt="Gold Plated Earrings" class="w-full h-64 object-cover" loading="lazy">
+                    <div class="p-6">
+                        <h3 class="text-xl font-sans font-bold text-primary mb-2">Gold Plated Earrings</h3>
+                        <p class="text-gray-600 mb-4">Elegant gold plated hoops with delicate engravings</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-secondary font-bold text-lg">$65.99</span>
+                            <button class="bg-primary text-white px-4 py-2 rounded hover:bg-secondary transition duration-300">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 3 -->
+                <div class="bg-gray-50 rounded-lg overflow-hidden shadow-md hover:shadow-lg transition duration-300">
+                    <img src="https://turquoisetradersdirect.com/cdn/shop/products/image_3d1c71a5-c447-472e-a8ef-99edd8ba4273.jpg?v=1645733393&width=550" alt="Gemstone Bracelet" class="w-full h-64 object-cover" loading="lazy">
+                    <div class="p-6">
+                        <h3 class="text-xl font-sans font-bold text-primary mb-2">Gemstone Bracelet</h3>
+                        <p class="text-gray-600 mb-4">Handwoven bracelet with natural gemstones</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-secondary font-bold text-lg">$75.99</span>
+                            <button class="bg-primary text-white px-4 py-2 rounded hover:bg-secondary transition duration-300">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shopping Cart Modal -->
+    <div id="cart" class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden">
+        <div class="absolute right-0 top-0 h-full bg-white w-full md:w-1/2 lg:w-1/3 overflow-y-auto">
+            <div class="p-6">
+                <div class="flex justify-between items-center mb-6">
+                    <h2 class="text-2xl font-sans font-bold text-primary">Your Cart</h2>
+                    <button id="close-cart" class="text-gray-500 hover:text-primary">
+                        <i class="fas fa-times text-xl"></i>
+                    </button>
+                </div>
+                
+                <div class="border-b pb-4 mb-4">
+                    <div class="flex justify-between mb-2">
+                        <span class="text-gray-600">Subtotal</span>
+                        <span class="font-bold">$0.00</span>
+                    </div>
+                    <div class="flex justify-between mb-2">
+                        <span class="text-gray-600">Shipping</span>
+                        <span class="font-bold">Calculated at checkout</span>
+                    </div>
+                    <div class="flex justify-between text-lg font-bold mt-4">
+                        <span>Total</span>
+                        <span>$0.00</span>
+                    </div>
+                </div>
+                
+                <button class="w-full bg-primary text-white py-3 rounded hover:bg-secondary transition duration-300 mb-4">Checkout</button>
+                <p class="text-center text-gray-500">or <a href="#products" class="text-primary hover:underline">Continue Shopping</a></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Checkout Page (Mockup) -->
+    <section id="checkout" class="py-16 bg-gray-50 hidden">
+        <div class="container mx-auto px-4 max-w-4xl">
+            <h2 class="text-3xl font-sans font-bold text-center text-primary mb-12">Checkout</h2>
+            
+            <div class="bg-white rounded-lg shadow-md p-8">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Shipping Information -->
+                    <div>
+                        <h3 class="text-xl font-sans font-bold text-primary mb-4">Shipping Information</h3>
+                        <form>
+                            <div class="mb-4">
+                                <label class="block text-gray-700 mb-2">Full Name</label>
+                                <input type="text" class="w-full px-4 py-2 border rounded focus:outline-none focus:ring-2 focus:ring-secondary">
+                            </div>
+                            <div class="mb-4">
+                                <label class="block text-gray-700 mb-2">Email</label>
+                                <input type="email" class="w-full px-4 py-2 border rounded focus:outline-none focus:ring-2 focus:ring-secondary">
+                            </div>
+                            <div class="mb-4">
+                                <label class="block text-gray-700 mb-2">Address</label>
+                                <input type="text" class="w-full px-4 py-2 border rounded focus:outline-none focus:ring-2 focus:ring-secondary">
+                            </div>
+                            <div class="grid grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-gray-700 mb-2">City</label>
+                                    <input type="text" class="w-full px-4 py-2 border rounded focus:outline-none focus:ring-2 focus:ring-secondary">
+                                </div>
+                                <div>
+                                    <label class="block text-gray-700 mb-2">ZIP Code</label>
+                                    <input type="text" class="w-full px-4 py-2 border rounded focus:outline-none focus:ring-2 focus:ring-secondary">
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                    
+                    <!-- Payment Information -->
+                    <div>
+                        <h3 class="text-xl font-sans font-bold text-primary mb-4">Payment Method</h3>
+                        <div class="mb-6">
+                            <div class="flex items-center mb-2">
+                                <input type="radio" id="credit-card" name="payment" checked class="mr-2">
+                                <label for="credit-card" class="text-gray-700">Credit Card</label>
+                            </div>
+                            <div class="flex items-center mb-2">
+                                <input type="radio" id="paypal" name="payment" class="mr-2">
+                                <label for="paypal" class="text-gray-700">PayPal</label>
+                            </div>
+                            <div class="flex items-center">
+                                <input type="radio" id="bank-transfer" name="payment" class="mr-2">
+                                <label for="bank-transfer" class="text-gray-700">Bank Transfer</label>
+                            </div>
+                        </div>
+                        
+                        <div class="border-t pt-6">
+                            <h4 class="text-lg font-sans font-bold text-primary mb-4">Order Summary</h4>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-600">Subtotal</span>
+                                <span class="font-bold">$0.00</span>
+                            </div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-600">Shipping</span>
+                                <span class="font-bold">$5.99</span>
+                            </div>
+                            <div class="flex justify-between text-lg font-bold mt-4">
+                                <span>Total</span>
+                                <span>$5.99</span>
+                            </div>
+                        </div>
+                        
+                        <button class="w-full bg-primary text-white py-3 rounded hover:bg-secondary transition duration-300 mt-6">Place Order</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="text-xl font-sans font-bold mb-4">Artisan Jewelry</h3>
+                    <p class="mb-4">Handcrafted jewelry made with love and attention to detail.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="hover:text-secondary"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="hover:text-secondary"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="hover:text-secondary"><i class="fab fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-xl font-sans font-bold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-secondary">Home</a></li>
+                        <li><a href="#products" class="hover:text-secondary">Shop</a></li>
+                        <li><a href="#about" class="hover:text-secondary">About Us</a></li>
+                        <li><a href="#contact" class="hover:text-secondary">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-sans font-bold mb-4">Contact Us</h3>
+                    <p class="mb-2"><i class="fas fa-map-marker-alt mr-2"></i> 123 Jewelry St, Artisan City</p>
+                    <p class="mb-2"><i class="fas fa-phone mr-2"></i> (123) 456-7890</p>
+                    <p><i class="fas fa-envelope mr-2"></i> contact@artisanjewelry.com</p>
+                </div>
+            </div>
+            <div class="border-t border-secondary mt-8 pt-8 text-center">
+                <p>&copy; 2023 Artisan Jewelry. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Cart functionality
+        const cartButton = document.querySelector('a[href="#cart"]');
+        const closeCartButton = document.getElementById('close-cart');
+        const cartModal = document.getElementById('cart');
+        
+        cartButton.addEventListener('click', (e) => {
+            e.preventDefault();
+            cartModal.classList.remove('hidden');
+        });
+        
+        closeCartButton.addEventListener('click', () => {
+            cartModal.classList.add('hidden');
+        });
+        
+        // Add to cart buttons
+        const addToCartButtons = document.querySelectorAll('button:contains("Add to Cart")');
+        addToCartButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                // In a real implementation, this would add the product to cart
